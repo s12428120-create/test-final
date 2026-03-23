@@ -1,0 +1,6 @@
+.redBg{
+    background-color: blue;
+}
+.active{
+    border:solid 2px green;
+}
